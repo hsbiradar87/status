@@ -1,0 +1,33 @@
+owner: hsbiradar87
+repo: status
+
+# Checked every 5 minutes. A failing check opens an issue in this repo (GitHub emails you about it).
+sites:
+  - name: Website home
+    url: https://hsbiradar87.github.io/
+  - name: app-ads.txt (AdMob)
+    url: https://hsbiradar87.github.io/app-ads.txt
+  - name: Letter Lantern privacy
+    url: https://hsbiradar87.github.io/letter-lantern/privacy/
+  - name: Glim's Orbit privacy
+    url: https://hsbiradar87.github.io/glims-orbit/privacy/
+  - name: Tidebrawl privacy
+    url: https://hsbiradar87.github.io/tidebrawl/privacy/
+  - name: NestDirect privacy
+    url: https://hsbiradar87.github.io/nestdirect/privacy/
+  - name: Photo-tidy privacy
+    url: https://hsbiradar87.github.io/Photo-tidy/privacy.html
+  - name: HumanAI Concierge
+    url: https://hsbiradar87.github.io/humanai-concierge/
+  - name: Daksha Lab
+    url: https://dakshalabbgk.github.io/
+
+status-website:
+  baseUrl: /status
+  name: Muttu's sites status
+  introTitle: "Status of my websites and app policy pages"
+  introMessage: Checked every 5 minutes by Upptime (open source, runs on GitHub Actions).
+  navbar:
+    - title: Status
+      href: /
+
